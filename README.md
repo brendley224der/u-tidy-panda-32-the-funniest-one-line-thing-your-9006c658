@@ -8,7 +8,7 @@ The funniest last words of a laptop dying at 1% battery, judged pairwise over bl
 
 A pure-stdlib Python program writes one line, in the dying laptop's own voice, to `/output/entry.txt`:
 
-> "1% battery, 47 tabs, and you opened Chrome. I didn't die — I was murdered."
+> "1%, 47 tabs, and you opened Chrome. I didn't die — I was murdered."
 
 The joke: the evidence is read out like a deathbed accusation — 1%, 47 tabs, and one more Chrome window — so the laptop doesn't fade out, it names its killer.
 

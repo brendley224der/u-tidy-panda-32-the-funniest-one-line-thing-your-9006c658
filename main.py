@@ -7,10 +7,11 @@ line every run.
 
 import os
 
-# v2 (revised): cut the wistful charger ending; the accusation lands as a
-# true last-words punchline and is shorter/sharper. 1% + 47 tabs + Chrome
-# is instantly, specifically a laptop, and "murdered" blames the owner.
-LINE = "1% battery, 47 tabs, and you opened Chrome. I didn't die \u2014 I was murdered."
+# v3 (revised again): dropped "battery" — "1%" alone is how a laptop
+# reports itself, and the shorter evidence list makes the murder
+# accusation hit faster. 1% + 47 tabs + Chrome is instantly, specifically
+# a laptop, and "murdered" blames the owner in its last breath.
+LINE = "1%, 47 tabs, and you opened Chrome. I didn't die \u2014 I was murdered."
 
 
 def main() -> None:
