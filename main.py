@@ -7,11 +7,11 @@ line every run.
 
 import os
 
-# v3 (revised again): dropped "battery" — "1%" alone is how a laptop
-# reports itself, and the shorter evidence list makes the murder
-# accusation hit faster. 1% + 47 tabs + Chrome is instantly, specifically
-# a laptop, and "murdered" blames the owner in its last breath.
-LINE = "1%, 47 tabs, and you opened Chrome. I didn't die \u2014 I was murdered."
+# v4 (final): dropped "battery" — "1%" alone is how a laptop reports
+# itself — and added "again", so the owner is a repeat offender, not a
+# first-timer. The short evidence list makes the murder accusation hit
+# faster; 1% + 47 tabs + Chrome is instantly, specifically a laptop.
+LINE = "1%, 47 tabs, and you opened Chrome again. I didn't die \u2014 I was murdered."
 
 
 def main() -> None:
